@@ -1,0 +1,13 @@
+v1
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_01.csv","timestamp":1797710900682,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_02.csv","timestamp":1797710903686,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_03.csv","timestamp":1797710906689,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_04.csv","timestamp":1797710909693,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_05.csv","timestamp":1797710912702,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_06.csv","timestamp":1797710915708,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_07.csv","timestamp":1797710918712,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_08.csv","timestamp":1797710921715,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_09.csv","timestamp":1797710924722,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_10.csv","timestamp":1797710927723,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_11.csv","timestamp":1797710930732,"batchId":0}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/stream_input/batch_12.csv","timestamp":1797710933735,"batchId":0}

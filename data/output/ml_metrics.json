@@ -1,0 +1,15 @@
+{
+  "total_rows": 5917,
+  "train_rows": 4781,
+  "test_rows": 1136,
+  "classification": {
+    "model": "RandomForestClassifier (numTrees=50, maxDepth=8)",
+    "accuracy": 0.7069,
+    "f1": 0.7066,
+    "auc_roc": 0.7742
+  },
+  "clustering": {
+    "model": "KMeans (k=3)",
+    "silhouette": 0.9859
+  }
+}

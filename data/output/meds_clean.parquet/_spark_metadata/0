@@ -1,0 +1,5 @@
+v1
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/output/meds_clean.parquet/part-00000-dc6cc57b-2f28-4528-9188-82f56d4a1e72-c000.snappy.parquet","size":74065,"isDir":false,"modificationTime":1797711524171,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/output/meds_clean.parquet/part-00001-dedb6570-89e9-42bb-8a8a-8512078c377e-c000.snappy.parquet","size":79844,"isDir":false,"modificationTime":1797711524171,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/output/meds_clean.parquet/part-00002-a902f96e-1662-4c2e-8743-66bb054ba3e8-c000.snappy.parquet","size":74656,"isDir":false,"modificationTime":1797711524171,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/Gostzegho/Desktop/cnops_bigdata_spark/data/output/meds_clean.parquet/part-00003-ed21f69d-cdad-4d0d-89d7-ac6ebf508858-c000.snappy.parquet","size":75222,"isDir":false,"modificationTime":1797711524171,"blockReplication":1,"blockSize":33554432,"action":"add"}
